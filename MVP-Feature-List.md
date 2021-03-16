@@ -1,5 +1,5 @@
 _Minimum Viable Product Feature List_
-# Code Hunt
+# EverNoteClone
 ## 1. Notes
 * create read update delete notes, view notes, tags on notes that can be searched for, change which notebook a note is associated with
 ## 2. Notebooks
