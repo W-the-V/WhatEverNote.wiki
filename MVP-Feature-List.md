@@ -5,7 +5,7 @@ _Minimum Viable Product Feature List_
 ## 2. Notebooks
 * notes will belong to a notebook, notebooks will belong to users, 
 ## 3. Tags
-* on notes and notebooks 
+* On notes and notebooks, users can search by tag 
 ## 4. Rich-text editing
 * text editor for notes
 ## 5. Bonus: Dark Mode
