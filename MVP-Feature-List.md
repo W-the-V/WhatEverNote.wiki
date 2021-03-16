@@ -1,0 +1,16 @@
+_Minimum Viable Product Feature List_
+# Code Hunt
+## 1. Notes
+* create read update delete notes, view notes, tags on notes that can be searched for, change which notebook a note is associated with
+## 2. Notebooks
+* notes will belong to a notebook, notebooks will belong to users, 
+## 3. Tags
+* on notes and notebooks 
+## 4. Rich-text editing
+* text editor for notes
+## 5. Bonus: Dark Mode
+* website viewers can switch between light mode and dark mode on demand
+## 6. Bonus: Search
+* Users can search notes, notebooks, by tag or by name
+## 7. Bonus: Auto save
+* Notes are auto-saved
