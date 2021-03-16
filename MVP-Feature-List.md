@@ -1,9 +1,9 @@
 _Minimum Viable Product Feature List_
-# EverNoteClone
+# EverNote Clone
 ## 1. Notes
 * Create, read, update, delete notes. View notes, tags on notes that can be searched for and change which notebook a note is associated with
 ## 2. Notebooks
-* notes will belong to a notebook, notebooks will belong to users, 
+* Notes will belong to a notebook, notebooks will belong to users, 
 ## 3. Tags
 * On notes and notebooks, users can search by tag 
 ## 4. Rich-text editing
