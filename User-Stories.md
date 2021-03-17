@@ -123,3 +123,36 @@ As a logged-in user I would like to **create and edit my notes** so I can **stor
     - **Then** the save button will be displayed on the note editor for now
 3. **Given** the note already exists
     -
+
+## Rich Text Formatting
+
+As a logged-in user I would like to ** Use a rich text editor ** to format and edit my notes.
+
+## Questions
+
+- Can I change the justification of a note?
+- Can I change the font, color, size and boldness of the text in my note?
+- Can I use bullet points or numbered lists in my notes?
+- Can I add links to my notes?
+- Am I able to add photos or videos to my notes?
+
+### Acceptance Criteria
+
+1. **Given** that a user is logged in
+    - **When** I am on 'notepad' (the text editor) 
+    - **Then** I have the ability to change my text formatting ie. Justify-left, center , Justify-right. 
+2. **Given** that a user is on the notepad
+    - **When** I highlight a portion of the text and change the font, color and style of the text
+    - **Then** only that portion of the text is edited. 
+3. **Given** that a user is on the notepad
+    - **When** a user clicks on the Rich Text formatting button for color, highlighting, font etc
+    - **Then** the text typed after the button-click will match the requested formatting/style.
+4. **Given** that the user has their desired text highlighted
+    - **When** a user clicks on the embedded link tag
+    - **Then** the user enters in the url for the links location and it saves the embedded link as a link in the note
+5. **Given** that the user is on the notepad
+    - **When** a user clicks on the add video/photo button
+    - **Then** the user is asked to imput a url to the video/ asked to upload a file from their machine. 
+6. **Given** that the user is on the notepad
+    - **When** a user clicks on the bulleted list or numbered list
+    - **Then** The note is formatted in a bulleted list or numbered list.
