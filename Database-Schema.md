@@ -11,8 +11,8 @@
 
 
 
-* Sequelize `hasMany` `Notebooks` association
-* Sequelize `hasMany` `Notes` association
+* `Users` `hasMany` `Notebooks` association
+* `Users` `hasMany` `Notes` association
 
 
 ## `Notebooks`
@@ -23,7 +23,7 @@
 |`name`|varchar(55)|not null, unique|
 |`user_id`|integer|not null, foreign key|
 
-* Sequelize `belongsTo` `Users` association
+* `Notebooks` `belongsTo` `Users` association
 
 ## `Notes`
 
@@ -35,9 +35,9 @@
 |`user_id`|integer|not null, foreign key|
 
 
-* Sequelize `hasMany` `NotesToTags` association
-* Sequelize `belongsTo` `Notebooks` association
-* Sequelize `belongsTo` `Users` association
+* `Notes` `hasMany` `NotesToTags` association
+* `Notes` `belongsTo` `Notebooks` association
+* `Notes` `belongsTo` `Users` association
 
 ## `NotesToTags`
 
@@ -47,8 +47,8 @@
 |`note_id`|integer|not null, foreign key|
 |`tag_id`|integer|not null, foreign key|
 
-* Sequelize `belongsTo` `Notes` association
-* Sequelize `belongsTo` `Tags` association
+* `NotesToTags` `belongsTo` `Notes` association
+* `NotesToTags` `belongsTo` `Tags` association
 
 
 ## `Tags`
@@ -58,7 +58,7 @@
 |`id`|serial|not null, primary key|
 |`tag`|varchar(255)|not null|
 
-* Sequelize `hasMany` `NotesToTags` association
+* `Tags` `hasMany` `NotesToTags` association
 
 
 ### Migration order: Users -> Notebooks -> Notes -> Tags -> NotesToTags
