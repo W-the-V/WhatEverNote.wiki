@@ -4,117 +4,61 @@
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`firstName`|varchar(20)|not null|
-|`lastName`|varchar(20)|not null|
+|`firstName`|varchar(25)|not null|
+|`lastName`|varchar(25)|not null|
 |`email`|varchar(255)|not null, unique|
 |`hashedPassword`|binary|not null|
-|`profilePicture`|varchar(255)|null|
-|`joinedAt`|date|not null|
-
-
-* Sequelize `hasMany` `Bookings` association
-* Sequelize `hasMany` `Reviews` association
-
-
-## `Spots`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|serial|not null, primary key|
-|`name`|varchar(55)|not null|
-|`description`|text|not null|
-|`price`|money|not null|
-|`address`|varchar(100)|not null|
-|`availabilityDate`|daterange|null|
-|`type`|string|not null|
-|`stateId`|integer|not null, foreign key|
-|`cityId`|integer|not null, foreign key|
-
-
-* Sequelize `hasMany` `Bookings` association
-* Sequelize `hasMany` `Reviews` association
-* Sequelize `hasMany` `Images` association
-* Sequelize `hasMany` `Joins` association
-* Sequelize `belongsTo` `States` association
-* Sequelize `belongsTo` `Cities` association
 
 
 
-## `Bookings`
+* Sequelize `hasMany` `Notebooks` association
+* Sequelize `hasMany` `Notes` association
+
+
+## `Notebooks`
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`bookingDate`|date|not null|
-|`time`|time|not null|
-|`totalPrice`|money|not null|
-|`spotId`|integer|not null, foreign key|
-|`userId`|integer|not null, foreign key|
-|`createdAt`|date|not null|
-|`updatedAt`|date|not null|
+|`name`|varchar(55)|not null, unique|
+|`user_id`|integer|not null, foreign key|
 
-* Sequelize `hasMany` `Reviews` association
-* Sequelize `belongsTo` `Spots` association
 * Sequelize `belongsTo` `Users` association
 
-## `Reviews`
+## `Notes`
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`rating`|smallint|not null|
-|`body`|text|not null|
-|`spotId`|integer|not null, foreign key|
-|`userId`|integer|not null, foreign key|
-|`bookingId`|integer|not null, foreign key|
-|`createdAt`|date|not null|
-|`updatedAt`|date|not null|
+|`text`|text|not null|
+|`notebook_id`|integer|not null, foreign key|
+|`user_id`|integer|not null, foreign key|
 
-* Sequelize `belongsTo` `Spots` association
+
+* Sequelize `hasMany` `NotesToTags` association
+* Sequelize `belongsTo` `Notebooks` association
 * Sequelize `belongsTo` `Users` association
-* Sequelize `belongsTo` `Bookings` association
 
-## `States`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|serial|not null, primary key|
-|`name`|varchar(25)|not null, unique|
-
-* Sequelize `hasMany` `Spots` association
-* Sequelize `hasMany` `Cities` association
-
-## `Cities`
+## `NotesToTags`
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`name`|varchar(25)|not null|
-|`stateId`|integer|not null|
+|`note_id`|integer|not null, foreign key|
+|`tag_id`|integer|not null, foreign key|
 
-* Sequelize `hasMany` `Spots` association
-* Sequelize `belongsTo` `States` association
+* Sequelize `belongsTo` `Notes` association
+* Sequelize `belongsTo` `Tags` association
 
 
-## `Joins`
-
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|serial|not null, primary key|
-|`amenitiesId`|integer|not null|
-|`spotId`|integer|not null|
-
-* Sequelize `hasMany` `Spots` association
-* Sequelize `hasMany` `Amenities` association
-
-## `Amenities`
+## `Tags`
 
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`name`|varchar(30)|not null, unique|
-|`image`|varchar(255)|not null, unique|
+|`name`|varchar(55)|not null, unique|
 
-* Sequelize `belongsTo` `Joins` association
+* Sequelize `hasMany` `NotesToTags` association
 
-### Migration order: Users-> Types -> States -> Cities -> Spots -> Images -> Bookings -> Reviews -> Amenities -> Joins
+
+### Migration order: Users -> Notebooks -> Notes -> Tags -> NotesToTags
