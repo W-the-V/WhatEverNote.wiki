@@ -6,5 +6,5 @@ List of features needed for the minimum viable product (MVP).
 ## [User Stories](./User-Stories)
 Potential website User stories
 
-## [Database Schema](./User-Stories)
-Potential website User stories
+## [Database Schema](./Database-Schema)
+PostgreSQL database layout
