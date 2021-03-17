@@ -56,7 +56,7 @@
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|serial|not null, primary key|
-|`tag`|varchar(55)|not null, unique|
+|`tag`|varchar(255)|not null|
 
 * Sequelize `hasMany` `NotesToTags` association
 
