@@ -150,7 +150,7 @@ As a logged in user I would like to create notebooks which will contain notes.
     - **Then** I can edit the notebook by selecting among its actions. Actions include: delete notebook, rename notebook, share 
    notebook, add new note, add to shortcuts
 4. **Given** that there is at least one note in the folder
-    - **Then** I can delete a note using the note's actions which will be located at the end of its row in the display table. The note will be moved to trash. 
+    - **Then** I can delete a note using the note's actions which will be located at the end of its row in the display table. 
 5. **Given** that there is at least one notebook I can search for notebooks using the search feature at the top of the page on where the notebook table is displayed. 
 
 ## **Tags**
