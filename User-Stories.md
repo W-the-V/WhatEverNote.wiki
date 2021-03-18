@@ -128,6 +128,29 @@ As a logged-in user I would like to **create and edit my notes** so I can **stor
     - **When** when I open the menu or note
     - **Then** I can click a delete button to remove the note from my account.
 
+## **Tags**
+
+As a logged-in user I would like to **add tags to my notes** so I can **organize and find my notes** by tags.
+
+### **Questions**
+
+- How do I add a Tag?
+- How do I find notes by Tags?
+- How do I remove a Tag?
+- How do I edit a Tag?
+
+### **Acceptance Criteria**
+
+1. **Given** that the note is not yet created
+    - **When** I create a note
+    - **Then** there will be a place to add the tags that I want to the note
+2. **Given** that the note is already created
+    - **Then** I will see an edit tags button when I am viewing that note
+    - **Then** I will see an x button by the tag, that when clicked will delete the tag from the note
+3. **Given** that the note is already created and I am trying to search by tag
+    - **Then** on the left navigation panel, I will be able to click a "Tag" button that lists all of my created tags
+    - **Then** I can click any of the created tags that will show a search with all of my notes that have that tag.
+
 ## Rich Text Formatting
 
 As a logged-in user I would like to ** Use a rich text editor ** to format and edit my notes.
