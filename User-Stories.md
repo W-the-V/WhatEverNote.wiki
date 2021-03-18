@@ -122,7 +122,11 @@ As a logged-in user I would like to **create and edit my notes** so I can **stor
     - **When** the note is open/active
     - **Then** the save button will be displayed on the note editor for now
 3. **Given** the note already exists
-    -
+    - **When** I open the note
+    - **Then** it will update when I begin typing into it.
+4. **Given** I am logged in
+    - **When** when I open the menu or note
+    - **Then** I can click a delete button to remove the note from my account.
 
 ## Rich Text Formatting
 
