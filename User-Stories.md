@@ -11,8 +11,6 @@ As an **unauthorized user**, I want to **be able to login to the website via a
     - User will login via `/login` route
 - Where should the user be redirected after login?
     - User will be redirected to the `/home` homepage/ notebook dashboard
-- Will we allow OAuth authentication via a third party?
-    - Not yet -- maybe in a future story
 - What happens if the user doesn't exist yet?
     - Display the message `Invalid Login please try again.`
 - What happens if the user enters the wrong password?
