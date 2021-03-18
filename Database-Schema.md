@@ -12,7 +12,7 @@
 
 
 * `Users` `hasMany` `Notebooks` association
-* `Users` `hasMany` `Notes` association
+
 
 
 ## `Notebooks`
@@ -32,12 +32,12 @@
 |`id`|serial|not null, primary key|
 |`text`|text|not null|
 |`notebook_id`|integer|not null, foreign key|
-|`user_id`|integer|not null, foreign key|
+
 
 
 * `Notes` `hasMany` `NotesToTags` association
 * `Notes` `belongsTo` `Notebooks` association
-* `Notes` `belongsTo` `Users` association
+
 
 ## `NotesToTags`
 
