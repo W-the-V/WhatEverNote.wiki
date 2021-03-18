@@ -134,25 +134,25 @@ As a logged in user I would like to create notebooks which will contain notes.
 ### ***Questions***
 
 - How do I create a notebook?
-
 - How do I add notes?
-
 - How can I edit a notebook?
-
 - How can I delete a notebook?
-
-How can I search my notebooks?
+- How can I search my notebooks?
 
 ### **Acceptance Criteria**
 
-1. The user will have a default notebook created when the account is made.
-   - To create a new notebook there will be a button on the Notebooks Page that will create a new notebook.
-2. If I am inside a notebook, my notes will be listed to the side and the rich-text editor will be displayed to make a new note.
-   - I can also use the actions button in the table for that specific notebook  and select "Add a note"
-3. I can edit a notebook by selecting among it's actions
-   - Actions include: delete notebook, rename notebook, share notebook, add new note, add to shortcuts
-4. I can delete a note using the note's actions which will be located at the end of its row in the display table.
-5. I can search for my notebook using the search feature at the top of the page on the notebook display page. 
+1. **Given** the user is logged in
+   **Then** there will be a default notebook created when the account was made.
+   **Then** I can create a new notebook using a "Create new notebook" button on the Notebooks Display Page.
+2. **Given** that I am inside a notebook, 
+   **Then** my notes will be listed to the side and the rich-text editor will be displayed to make a new note. I can also use the 
+   actions button in the table for that specific notebook  and select "Add a note"
+3. **Given** that I have selected a notebook or am inside a notebook
+   **Then** I can edit the notebook by selecting among its actions. Actions include: delete notebook, rename notebook, share 
+   notebook, add new note, add to shortcuts
+4. **Given that there is at least one note in the folder
+   **Then** I can delete a note using the note's actions which will be located at the end of its row in the display table.
+5. **Given** that there is at least one notebook I can search for notebooks using the search feature at the top of the page on where the notebook table is displayed. 
 
 ## **Tags**
 
