@@ -40,7 +40,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a
 
 ## **Signup**
 
-As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access ~~Evernote~~**.
+As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access WhatEverNote**.
 
 ### **Questions**
 
@@ -69,7 +69,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website vi
 
 ## **Demo User**
 
-As a **first-time user who just wants to demo ~~Evernote~~**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access ~~Evernote~~ without having to go through the trouble of creating a new account**.
+As a **first-time user who just wants to demo WhatEverNote**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access WhatEverNote without having to go through the trouble of creating a new account**.
 
 ### **Questions**
 
