@@ -145,10 +145,12 @@ As a logged-in user I would like to **add tags to my notes** so I can **organize
     - **When** I create a note
     - **Then** there will be a place to add the tags that I want to the note
 2. **Given** that the note is already created
-    - **Then** I will see an edit tags button when I am viewing that note
+    - **When** I am viewing a note
+    - **Then** I will see an edit button by the listed tags
+    - **When** I am viewing a note
     - **Then** I will see an x button by the tag, that when clicked will delete the tag from the note
 3. **Given** that the note is already created and I am trying to search by tag
-    - **Then** on the left navigation panel, I will be able to click a "Tag" button that lists all of my created tags
+    - **When** on the left navigation panel, I will be able to click a "Tag" button that lists all of my created tags
     - **Then** I can click any of the created tags that will show a search with all of my notes that have that tag.
 
 ## Rich Text Formatting
