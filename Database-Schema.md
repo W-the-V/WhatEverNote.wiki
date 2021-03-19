@@ -31,6 +31,7 @@
 |-|-|-|
 |`id`|serial|not null, primary key|
 |`text`|text|not null|
+|`title`|text|not null|
 |`notebook_id`|integer|not null, foreign key|
 
 
